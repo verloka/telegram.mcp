@@ -1,0 +1,5 @@
+{
+  "permissions": {
+    "allow": ["mcp__telegram-channel__post_to_channel"]
+  }
+}
